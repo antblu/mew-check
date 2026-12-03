@@ -1,0 +1,7 @@
+mediapipe==0.10.32
+# MediaPipe requires the contrib wheel, which includes the full opencv-python cv2 API.
+opencv-contrib-python==4.11.0.86
+numpy==2.2.6
+sounddevice==0.5.2
+
+Pillow==13.0.0

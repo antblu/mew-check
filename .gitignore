@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+models/
+config.json
+sessions.db*
+
+dist/
